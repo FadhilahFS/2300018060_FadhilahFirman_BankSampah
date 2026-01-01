@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "637223684442",
+    "firebase_url": "https://banksampahkrj-78f0d-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "banksampahkrj-78f0d",
+    "storage_bucket": "banksampahkrj-78f0d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:637223684442:android:df5169d8574a7261994b63",
+        "android_client_info": {
+          "package_name": "com.example.sampahkrj"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtZliPjPhd-HSCHiZnPpXIka5fdU_fkdU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
